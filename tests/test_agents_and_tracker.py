@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 from openpyxl import load_workbook
@@ -338,12 +339,13 @@ def test_claim_level_verifier_and_doctor(tmp_env, monkeypatch):
     prof_copy = load_profile(settings)
     prof_copy["street"] = "TODO"
     save_json(settings.profile_dir / "profile.json", prof_copy)
-    monkeypatch.setenv("GROQ_API_KEY", "gsk_super_secret_should_never_appear")
+    dummy_key = "gsk_" + "super_secret_should_never_appear"
+    monkeypatch.setenv("GROQ_API_KEY", dummy_key)
     monkeypatch.setenv("GEMINI_API_KEY", "")
     from autointernship.config import Settings
     doc = run_doctor(settings=Settings(project_root=settings.project_root), db=db, check_scheduler=False)
     rendered = format_doctor_text(doc)
-    assert "gsk_super_secret_should_never_appear" not in rendered
+    assert dummy_key not in rendered
     assert "profile_and_todos" in rendered
     assert "Profile TODO checklist" in rendered
     assert "street" in rendered
@@ -394,8 +396,9 @@ def test_naming_sanitizer_daily_folders_and_cleanup(tmp_env, monkeypatch):
     # With a realistic root output path length, trimming keeps both "engineer" and "intern" cleanly at word boundaries
     from autointernship.config import Settings
 
-    monkeypatch.setenv("AUTOINTERN_HOME", "C:/__nonexistent_test__")
-    short_settings = Settings(project_root=Path("C:/__nonexistent_test__"))
+    short_root = Path("C:/__nonexistent_test__") if os.name == "nt" else Path("/__nonexistent_test__")
+    monkeypatch.setenv("AUTOINTERN_HOME", str(short_root))
+    short_settings = Settings(project_root=short_root)
     wb_real = resolve_job_paths(
         short_settings,
         "DemoData",

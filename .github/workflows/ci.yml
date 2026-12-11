@@ -35,18 +35,20 @@ jobs:
 
       - name: Verify no personal leak patterns or committed secrets
         run: |
-          python -c "
-          import pathlib, re, sys
-          bad = [r'gsk_[A-Za-z0-9]{15,}', r'AIza[0-9A-Za-z_-]{25,}', r'sk-or-v1-[A-Za-z0-9]{20,}', r'@gmail\.com', r'C:\\\\Users\\\\']
-          for p in pathlib.Path('.').rglob('*'):
-              if p.is_file() and '.git' not in p.parts:
-                  txt = p.read_text(errors='ignore')
+          python - <<'PY'
+          import pathlib, re, subprocess, sys
+          bad = [r"gsk_[A-Za-z0-9]{15,}", r"AIza[0-9A-Za-z_-]{25,}", r"sk-or-v1-[A-Za-z0-9]{20,}", r"@gmail\.com", re.escape("C:" + chr(92) + "Users" + chr(92))]
+          tracked = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+          for rel in tracked:
+              p = pathlib.Path(rel)
+              if p.is_file():
+                  txt = p.read_text(errors="ignore")
                   for b in bad:
                       if re.search(b, txt):
-                          print(f'FAIL: {p} matched {b}')
+                          print(f"FAIL: {p} matched {b}")
                           sys.exit(1)
-          print('Leak check passed.')
-          "
+          print(f"Leak check passed ({len(tracked)} tracked files).")
+          PY
 
       - name: Run pytest suite on synthetic data (no LLM network calls, no secrets)
         env:

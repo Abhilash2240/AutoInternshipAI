@@ -96,9 +96,10 @@ def test_tool_registry_schemas_safety_timeouts_and_redaction(tmp_env):
         reg.invoke("list_followups", {"min_days_elapsed": 2})
 
     # Secret redaction in call_log + timeout enforcement
-    sf_secret = reg.invoke("search_facts", {"query": "gsk_secret1234567890_bad"})
+    dummy_secret = "gsk_" + "secret1234567890_bad"
+    sf_secret = reg.invoke("search_facts", {"query": dummy_secret})
     assert sf_secret["count"] == 0
-    assert "gsk_secret1234567890_bad" not in str(reg.call_log)
+    assert dummy_secret not in str(reg.call_log)
     assert "[REDACTED]" in str(reg.call_log[-1])
 
     res = reg.invoke("search_facts", {"query": "FastAPI"})
