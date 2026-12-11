@@ -132,7 +132,12 @@ Every safety promise is enforced in code — not only in prompts:
 
 ## Quick start (5 steps)
 
-> **Platform note:** Tested end-to-end on **Windows 11** (PowerShell + MiKTeX + Playwright Chromium) and offline CI on **Ubuntu**. On **macOS / Linux**, install TeX Live (`pdflatex`) and adjust scheduling from Windows Task Scheduler to `cron` or `launchd`.
+> **Platform note:** Tested end-to-end on **Windows 11** (PowerShell + MiKTeX + Playwright Chromium) and offline CI on **Ubuntu**. **macOS is untested** (likely needs TeX Live `pdflatex` and `launchd` instead of Task Scheduler). On **Ubuntu / Debian**, install TeX Live plus `cm-super` (needed by `microtype` for scalable T1 fonts):
+> ```bash
+> sudo apt-get install -y texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended cm-super
+> ```
+>
+> **CI Note:** GitHub Actions runs all tests offline against synthetic `*.example.json` data with `GROQ_API_KEY=""`, `GEMINI_API_KEY=""`, no secrets, mocked/local HTML forms under `xvfb-run`, and no live network calls to LLM APIs or ATS boards. Passing CI verifies deterministic filters, LaTeX rendering, claim guards, safety gates, and agent/tool wiring — it does **not** test live ATS feed uptime, real Groq/Gemini outputs or rate limits, Gmail OAuth drafting, Windows MiKTeX setup, or macOS compatibility.
 
 ### 1. Install the Antigravity plugin
 ```bash
