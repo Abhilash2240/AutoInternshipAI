@@ -99,7 +99,8 @@ def resolve_pdflatex(settings: Settings | None = None) -> str:
 
     for cand in candidates:
         if cand and Path(cand).is_file():
-            return str(Path(cand).resolve())
+            # Preserve symlink filename (on Linux /usr/bin/pdflatex -> pdftex selects format via argv[0])
+            return os.path.abspath(str(cand))
     raise FileNotFoundError(
         "pdflatex.exe not found. Install MiKTeX (`winget install MiKTeX.MiKTeX`) or set PDFLATEX_PATH in .env."
     )
@@ -132,7 +133,7 @@ def compile_latex_to_pdf(
     env["MIKTEX_AUTOINSTALL"] = "1"
     exe_dir = str(Path(exe).parent)
     if exe_dir not in env.get("PATH", ""):
-        env["PATH"] = f"{exe_dir};{env.get('PATH', '')}"
+        env["PATH"] = f"{exe_dir}{os.pathsep}{env.get('PATH', '')}"
 
     with tempfile.TemporaryDirectory(prefix="autointern_tex_") as tmp_dir:
         tmp = Path(tmp_dir)
