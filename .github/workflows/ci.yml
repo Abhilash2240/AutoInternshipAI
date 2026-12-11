@@ -22,7 +22,7 @@ jobs:
       - name: Install LaTeX (pdfLaTeX) for 1-page resume tests
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended cm-super
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended cm-super xvfb
 
       - name: Install Python dependencies
         run: |
@@ -56,4 +56,4 @@ jobs:
           GROQ_API_KEY: ""
           GEMINI_API_KEY: ""
           OPENROUTER_API_KEY: ""
-        run: pytest -v tests
+        run: xvfb-run -a pytest -v tests
