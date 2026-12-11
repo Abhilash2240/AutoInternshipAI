@@ -1,0 +1,8 @@
+{
+  "max_llm_calls_per_run": 30,
+  "max_tokens_per_run": 60000,
+  "max_parallel_agents": 3,
+  "per_agent_step_limit": 4,
+  "daily_llm_call_cap": 120,
+  "per_call_timeout_seconds": 25.0
+}

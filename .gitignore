@@ -1,0 +1,40 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Private user configuration (keep only *.example.json in git)
+profile/*
+!profile/*.example.json
+config/sources.json
+config/output.json
+!config/*.example.json
+!config/agentic.json
+
+# Generated artifacts, logs, databases, and browser state
+resumes/
+applications/
+output/
+data/
+logs/
+reports/
+browser_profile/
+eval/
+*.db
+*.sqlite
+*.sqlite3
+tracker.xlsx
+FAILED_*.txt
+
+# Reference clones
+_original_reference/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/

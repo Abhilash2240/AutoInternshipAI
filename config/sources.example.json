@@ -1,0 +1,1372 @@
+{
+  "rate_limit_seconds": 0.25,
+  "respect_robots_txt": true,
+  "companies": [
+    {
+      "name": "Truefoundry",
+      "platform": "greenhouse",
+      "token": "truefoundry",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Observeai",
+      "platform": "greenhouse",
+      "token": "observeai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Togetherai",
+      "platform": "greenhouse",
+      "token": "togetherai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Anthropic",
+      "platform": "greenhouse",
+      "token": "anthropic",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Scaleai",
+      "platform": "greenhouse",
+      "token": "scaleai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Assemblyai",
+      "platform": "greenhouse",
+      "token": "assemblyai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Snorkelai",
+      "platform": "greenhouse",
+      "token": "snorkelai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Heygen",
+      "platform": "greenhouse",
+      "token": "heygen",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Speechify",
+      "platform": "greenhouse",
+      "token": "speechify",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Stabilityai",
+      "platform": "greenhouse",
+      "token": "stabilityai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Turing",
+      "platform": "greenhouse",
+      "token": "turing",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Vercel",
+      "platform": "greenhouse",
+      "token": "vercel",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Weightsandbiases",
+      "platform": "greenhouse",
+      "token": "weightsandbiases",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Pinecone",
+      "platform": "greenhouse",
+      "token": "pinecone",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Replit",
+      "platform": "greenhouse",
+      "token": "replit",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Descript",
+      "platform": "greenhouse",
+      "token": "descript",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Coreweave",
+      "platform": "greenhouse",
+      "token": "coreweave",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Freenome",
+      "platform": "greenhouse",
+      "token": "freenome",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Nuro",
+      "platform": "greenhouse",
+      "token": "nuro",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Sendbird",
+      "platform": "greenhouse",
+      "token": "sendbird",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Algolia",
+      "platform": "greenhouse",
+      "token": "algolia",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Launchdarkly",
+      "platform": "greenhouse",
+      "token": "launchdarkly",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Mixpanel",
+      "platform": "greenhouse",
+      "token": "mixpanel",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Fivetran",
+      "platform": "greenhouse",
+      "token": "fivetran",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Grafanalabs",
+      "platform": "greenhouse",
+      "token": "grafanalabs",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Neo4J",
+      "platform": "greenhouse",
+      "token": "neo4j",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Cockroachlabs",
+      "platform": "greenhouse",
+      "token": "cockroachlabs",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Singlestore",
+      "platform": "greenhouse",
+      "token": "singlestore",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Starburst",
+      "platform": "greenhouse",
+      "token": "starburst",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Tailscale",
+      "platform": "greenhouse",
+      "token": "tailscale",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Mattermost",
+      "platform": "greenhouse",
+      "token": "mattermost",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Synack",
+      "platform": "greenhouse",
+      "token": "synack",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Highradius",
+      "platform": "greenhouse",
+      "token": "highradius",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Zenoti",
+      "platform": "greenhouse",
+      "token": "zenoti",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Druva",
+      "platform": "greenhouse",
+      "token": "druva",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Groww",
+      "platform": "greenhouse",
+      "token": "groww",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Slice",
+      "platform": "greenhouse",
+      "token": "slice",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Porter",
+      "platform": "greenhouse",
+      "token": "porter",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Rubrik",
+      "platform": "greenhouse",
+      "token": "rubrik",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Databricks",
+      "platform": "greenhouse",
+      "token": "databricks",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Stripe",
+      "platform": "greenhouse",
+      "token": "stripe",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Coinbase",
+      "platform": "greenhouse",
+      "token": "coinbase",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Datadog",
+      "platform": "greenhouse",
+      "token": "datadog",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Cloudflare",
+      "platform": "greenhouse",
+      "token": "cloudflare",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Mongodb",
+      "platform": "greenhouse",
+      "token": "mongodb",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Elastic",
+      "platform": "greenhouse",
+      "token": "elastic",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Gitlab",
+      "platform": "greenhouse",
+      "token": "gitlab",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Airbnb",
+      "platform": "greenhouse",
+      "token": "airbnb",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Dropbox",
+      "platform": "greenhouse",
+      "token": "dropbox",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Reddit",
+      "platform": "greenhouse",
+      "token": "reddit",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Discord",
+      "platform": "greenhouse",
+      "token": "discord",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Okta",
+      "platform": "greenhouse",
+      "token": "okta",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Twilio",
+      "platform": "greenhouse",
+      "token": "twilio",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Figma",
+      "platform": "greenhouse",
+      "token": "figma",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Adyen",
+      "platform": "greenhouse",
+      "token": "adyen",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Duolingo",
+      "platform": "greenhouse",
+      "token": "duolingo",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Coursera",
+      "platform": "greenhouse",
+      "token": "coursera",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Airtable",
+      "platform": "greenhouse",
+      "token": "airtable",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Gusto",
+      "platform": "greenhouse",
+      "token": "gusto",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Brex",
+      "platform": "greenhouse",
+      "token": "brex",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Instacart",
+      "platform": "greenhouse",
+      "token": "instacart",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Lyft",
+      "platform": "greenhouse",
+      "token": "lyft",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Mercury",
+      "platform": "greenhouse",
+      "token": "mercury",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Pinterest",
+      "platform": "greenhouse",
+      "token": "pinterest",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Ramp",
+      "platform": "greenhouse",
+      "token": "ramp",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "6Sense",
+      "platform": "greenhouse",
+      "token": "6sense",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Braze",
+      "platform": "greenhouse",
+      "token": "braze",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Klaviyo",
+      "platform": "greenhouse",
+      "token": "klaviyo",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Affirm",
+      "platform": "greenhouse",
+      "token": "affirm",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Applovin",
+      "platform": "greenhouse",
+      "token": "applovin",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Asana",
+      "platform": "greenhouse",
+      "token": "asana",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Binance",
+      "platform": "greenhouse",
+      "token": "binance",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Bitgo",
+      "platform": "greenhouse",
+      "token": "bitgo",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Block",
+      "platform": "greenhouse",
+      "token": "block",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Carta",
+      "platform": "greenhouse",
+      "token": "carta",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Checkr",
+      "platform": "greenhouse",
+      "token": "checkr",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Chime",
+      "platform": "greenhouse",
+      "token": "chime",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Circleci",
+      "platform": "greenhouse",
+      "token": "circleci",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Contentful",
+      "platform": "greenhouse",
+      "token": "contentful",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Earnin",
+      "platform": "greenhouse",
+      "token": "earnin",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Epicgames",
+      "platform": "greenhouse",
+      "token": "epicgames",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Flexport",
+      "platform": "greenhouse",
+      "token": "flexport",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Gocardless",
+      "platform": "greenhouse",
+      "token": "gocardless",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Intercom",
+      "platform": "greenhouse",
+      "token": "intercom",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Khanacademy",
+      "platform": "greenhouse",
+      "token": "khanacademy",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Lattice",
+      "platform": "greenhouse",
+      "token": "lattice",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Modernhealth",
+      "platform": "greenhouse",
+      "token": "modernhealth",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "N26",
+      "platform": "greenhouse",
+      "token": "n26",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Newrelic",
+      "platform": "greenhouse",
+      "token": "newrelic",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Nextdoor",
+      "platform": "greenhouse",
+      "token": "nextdoor",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Pagerduty",
+      "platform": "greenhouse",
+      "token": "pagerduty",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Peloton",
+      "platform": "greenhouse",
+      "token": "peloton",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Qualtrics",
+      "platform": "greenhouse",
+      "token": "qualtrics",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Relativity",
+      "platform": "greenhouse",
+      "token": "relativity",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Robinhood",
+      "platform": "greenhouse",
+      "token": "robinhood",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Roblox",
+      "platform": "greenhouse",
+      "token": "roblox",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Samsara",
+      "platform": "greenhouse",
+      "token": "samsara",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Similarweb",
+      "platform": "greenhouse",
+      "token": "similarweb",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Smartsheet",
+      "platform": "greenhouse",
+      "token": "smartsheet",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Sofi",
+      "platform": "greenhouse",
+      "token": "sofi",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Squarespace",
+      "platform": "greenhouse",
+      "token": "squarespace",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Stitchfix",
+      "platform": "greenhouse",
+      "token": "stitchfix",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Sumologic",
+      "platform": "greenhouse",
+      "token": "sumologic",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Taboola",
+      "platform": "greenhouse",
+      "token": "taboola",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Tanium",
+      "platform": "greenhouse",
+      "token": "tanium",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Toast",
+      "platform": "greenhouse",
+      "token": "toast",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Tripadvisor",
+      "platform": "greenhouse",
+      "token": "tripadvisor",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Twitch",
+      "platform": "greenhouse",
+      "token": "twitch",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Upwork",
+      "platform": "greenhouse",
+      "token": "upwork",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Verkada",
+      "platform": "greenhouse",
+      "token": "verkada",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Waymo",
+      "platform": "greenhouse",
+      "token": "waymo",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "CRED",
+      "platform": "lever",
+      "token": "cred",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Meesho",
+      "platform": "lever",
+      "token": "meesho",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Hevo Data",
+      "platform": "lever",
+      "token": "hevodata",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Mindtickle",
+      "platform": "lever",
+      "token": "mindtickle",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Paytm",
+      "platform": "lever",
+      "token": "paytm",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Porter",
+      "platform": "lever",
+      "token": "porter",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Zilliz",
+      "platform": "lever",
+      "token": "zilliz",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Coupa",
+      "platform": "lever",
+      "token": "coupa",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Palantir",
+      "platform": "lever",
+      "token": "palantir",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Spotify",
+      "platform": "lever",
+      "token": "spotify",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "15Five",
+      "platform": "lever",
+      "token": "15five",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Binance",
+      "platform": "lever",
+      "token": "binance",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Immutable",
+      "platform": "lever",
+      "token": "immutable",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Sarvam AI",
+      "platform": "ashby",
+      "token": "sarvam",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Composio",
+      "platform": "ashby",
+      "token": "composio",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Atlan",
+      "platform": "ashby",
+      "token": "atlan",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Baseten",
+      "platform": "ashby",
+      "token": "baseten",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Braintrust",
+      "platform": "ashby",
+      "token": "braintrust",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Cartesia",
+      "platform": "ashby",
+      "token": "cartesia",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Clerk",
+      "platform": "ashby",
+      "token": "clerk",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Coder",
+      "platform": "ashby",
+      "token": "coder",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Cognition",
+      "platform": "ashby",
+      "token": "cognition",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Cohere",
+      "platform": "ashby",
+      "token": "cohere",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Decagon",
+      "platform": "ashby",
+      "token": "decagon",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Deepgram",
+      "platform": "ashby",
+      "token": "deepgram",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "ElevenLabs",
+      "platform": "ashby",
+      "token": "elevenlabs",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Harvey",
+      "platform": "ashby",
+      "token": "harvey",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Inngest",
+      "platform": "ashby",
+      "token": "inngest",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "LangChain",
+      "platform": "ashby",
+      "token": "langchain",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Linear",
+      "platform": "ashby",
+      "token": "linear",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "LlamaIndex",
+      "platform": "ashby",
+      "token": "llamaindex",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "LiveKit",
+      "platform": "ashby",
+      "token": "livekit",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Magic",
+      "platform": "ashby",
+      "token": "magic",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Mastra",
+      "platform": "ashby",
+      "token": "mastra",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Midjourney",
+      "platform": "ashby",
+      "token": "midjourney",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Modal",
+      "platform": "ashby",
+      "token": "modal",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Neon",
+      "platform": "ashby",
+      "token": "neon",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Perplexity AI",
+      "platform": "ashby",
+      "token": "perplexity",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Pika",
+      "platform": "ashby",
+      "token": "pika",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Pinecone",
+      "platform": "ashby",
+      "token": "pinecone",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Poolside",
+      "platform": "ashby",
+      "token": "poolside",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "PostHog",
+      "platform": "ashby",
+      "token": "posthog",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Ramp",
+      "platform": "ashby",
+      "token": "ramp",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Replit",
+      "platform": "ashby",
+      "token": "replit",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Resend",
+      "platform": "ashby",
+      "token": "resend",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Runway",
+      "platform": "ashby",
+      "token": "runway",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Sierra",
+      "platform": "ashby",
+      "token": "sierra",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Supabase",
+      "platform": "ashby",
+      "token": "supabase",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Vapi",
+      "platform": "ashby",
+      "token": "vapi",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Warp",
+      "platform": "ashby",
+      "token": "warp",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Weaviate",
+      "platform": "ashby",
+      "token": "weaviate",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "WorkOS",
+      "platform": "ashby",
+      "token": "workos",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Writer",
+      "platform": "ashby",
+      "token": "writer",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Airbyte",
+      "platform": "ashby",
+      "token": "airbyte",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Amplitude",
+      "platform": "ashby",
+      "token": "amplitude",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "ClickHouse",
+      "platform": "ashby",
+      "token": "clickhouse",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "ClickUp",
+      "platform": "ashby",
+      "token": "clickup",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Fullstory",
+      "platform": "ashby",
+      "token": "fullstory",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Hightouch",
+      "platform": "ashby",
+      "token": "hightouch",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Miro",
+      "platform": "ashby",
+      "token": "miro",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "MotherDuck",
+      "platform": "ashby",
+      "token": "motherduck",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Notion",
+      "platform": "ashby",
+      "token": "notion",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "OpenAI",
+      "platform": "ashby",
+      "token": "openai",
+      "tier": "startup",
+      "ai_focus": true
+    },
+    {
+      "name": "Prometheus",
+      "platform": "ashby",
+      "token": "prometheus",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Sentry",
+      "platform": "ashby",
+      "token": "sentry",
+      "tier": "startup",
+      "ai_focus": false
+    },
+    {
+      "name": "Swiggy",
+      "platform": "smartrecruiters",
+      "token": "Swiggy",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Freshworks",
+      "platform": "smartrecruiters",
+      "token": "Freshworks",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Bosch Group",
+      "platform": "smartrecruiters",
+      "token": "BoschGroup",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Experian",
+      "platform": "smartrecruiters",
+      "token": "Experian",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Western Digital",
+      "platform": "smartrecruiters",
+      "token": "WesternDigital",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Avery Dennison",
+      "platform": "smartrecruiters",
+      "token": "AveryDennison",
+      "tier": "established",
+      "ai_focus": false
+    },
+    {
+      "name": "Synechron",
+      "platform": "smartrecruiters",
+      "token": "Synechron",
+      "tier": "established",
+      "ai_focus": true
+    },
+    {
+      "name": "Leena AI",
+      "platform": "workable",
+      "token": "leena-ai",
+      "tier": "startup",
+      "ai_focus": true
+    }
+  ],
+  "remote_apis": [
+    {
+      "name": "Remotive Software Dev",
+      "type": "remotive",
+      "url": "https://remotive.com/api/remote-jobs?category=software-dev&limit=50",
+      "enabled": true
+    },
+    {
+      "name": "Remotive AI/ML & Data",
+      "type": "remotive",
+      "url": "https://remotive.com/api/remote-jobs?category=data&limit=50",
+      "enabled": true
+    }
+  ],
+  "manual_sources": [
+    {
+      "name": "Internshala (Python/AI/ML/Backend Internships \u2014 India & WFH)",
+      "mode": "manual",
+      "robots_status": "robots.txt disallows /*?* and /*,* query crawling",
+      "search_links": [
+        "https://internshala.com/internships/python-django,machine-learning,artificial-intelligence,backend-development-internship/work-from-home,bangalore,hyderabad,pune,chennai,delhi-ncr/",
+        "https://internshala.com/internships/software-development-internship/work-from-home,bangalore,hyderabad,pune,chennai/"
+      ]
+    },
+    {
+      "name": "Wellfound (India Software & AI/ML Startups)",
+      "mode": "manual",
+      "robots_status": "robots.txt disallows /_jobs/ and jobId query; login-gated",
+      "search_links": [
+        "https://wellfound.com/role/l/software-engineer/india",
+        "https://wellfound.com/role/l/machine-learning-engineer/india"
+      ]
+    },
+    {
+      "name": "Cutshort (India Python & AI Startups)",
+      "mode": "manual",
+      "robots_status": "robots.txt disallows /view/j/, /vj/ job pages",
+      "search_links": [
+        "https://cutshort.io/jobs/python-jobs",
+        "https://cutshort.io/jobs/artificial-intelligence-ai-jobs"
+      ]
+    },
+    {
+      "name": "Instahyre (India Tech)",
+      "mode": "manual",
+      "robots_status": "Blocks automated HTTP clients (HTTP 403); login-gated",
+      "search_links": [
+        "https://www.instahyre.com/search-jobs/"
+      ]
+    },
+    {
+      "name": "Naukri (Python / GenAI / Fresher / 2027 Batch)",
+      "mode": "manual",
+      "robots_status": "robots.txt disallows AI bots (GPTBot/ClaudeBot); terms prohibit scraping",
+      "search_links": [
+        "https://www.naukri.com/python-developer-intern-jobs",
+        "https://www.naukri.com/generative-ai-fresher-jobs"
+      ]
+    },
+    {
+      "name": "YC Work at a Startup (AI / Remote-eligible)",
+      "mode": "manual",
+      "robots_status": "Account login required to apply; pre-filtered search link",
+      "search_links": [
+        "https://www.workatastartup.com/jobs?query=AI&remote=only",
+        "https://www.workatastartup.com/jobs?query=Python&role=eng"
+      ]
+    },
+    {
+      "name": "LinkedIn (Manual Only \u2014 Never Automated)",
+      "mode": "manual",
+      "robots_status": "Strict policy: never scrape LinkedIn or automate Easy Apply",
+      "search_links": [
+        "https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer%20Intern&location=India",
+        "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer%20Intern%202027&location=India"
+      ]
+    }
+  ]
+}

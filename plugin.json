@@ -1,0 +1,17 @@
+{
+  "name": "autointernship-ai",
+  "displayName": "AutoInternshipAI",
+  "version": "1.0.0",
+  "description": "Human-approved internship and fresher job search plugin with public ATS discovery, 1-page LaTeX resume tailoring, claim-guard verification, and optional LangGraph multi-agent orchestration.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Abhilash Gundelli",
+    "url": "https://github.com/Abhilash2240"
+  },
+  "repository": "https://github.com/Abhilash2240/AutoInternshipAI",
+  "suggestedPrompts": [
+    "Run my daily internship search",
+    "Run my daily internship search in agentic mode",
+    "Show my application tracker"
+  ]
+}

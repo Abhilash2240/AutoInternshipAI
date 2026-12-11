@@ -1,0 +1,170 @@
+\documentclass[a4paper,<< doc_font_option >>]{article}
+
+% ---------- PAGE LAYOUT ----------
+\usepackage[
+    a4paper,
+    top=<< top_margin >>in,
+    bottom=<< bottom_margin >>in,
+    left=<< left_margin >>in,
+    right=<< right_margin >>in
+]{geometry}
+
+% ---------- PACKAGES ----------
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\urlstyle{same}
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{<< linespread >>}
+
+% ---------- SECTION FORMATTING ----------
+\titleformat{\section}
+  {\normalsize\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{<< sec_before >>pt}{<< sec_after >>pt}
+
+% ---------- LIST FORMATTING ----------
+\setlist[itemize]{
+    leftmargin=13pt,
+    label=\textbullet,
+    itemsep=<< itemsep >>pt,
+    topsep=<< topsep >>pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% ---------- CUSTOM COMMANDS ----------
+\newcommand{\resumeBullet}[1]{
+    \item {<< body_size_cmd >> #1}
+}
+
+\newcommand{\project}[3]{
+    \vspace{<< proj_vspace >>pt}
+    \noindent
+    \textbf{#1}
+    \hfill
+    \textit{<< body_size_cmd >> #3}
+    \par
+    \vspace{1pt}
+    \textit{<< body_size_cmd >> #2}
+}
+
+\newcommand{\educationEntry}[4]{
+    \noindent
+    \textbf{#1}
+    \hfill
+    \textit{<< body_size_cmd >> #2}
+    \par
+    #3
+    \hfill
+    \textbf{<< body_size_cmd >> #4}
+    \par
+}
+
+\begin{document}
+<% if use_half_pt %>\fontsize{10.5}{12.5}\selectfont<% endif %>
+
+% ---------- HEADER ----------
+\begin{center}
+    {\LARGE\textbf{<< header.name | upper | tex >>}}\\[4pt]
+
+    {<< body_size_cmd >>
+    << header.location | tex >>
+    \;|\;
+    << header.phone | tex >>
+    \;|\;
+    \href{mailto:<< header.email | tex_url >>}{<< header.email | tex >>}
+    }\\[3pt]
+
+    {<< body_size_cmd >>
+    <% if header.links.linkedin %>\href{<< header.links.linkedin | tex_url >>}{LinkedIn}<% endif %>
+    <% if header.links.github %><% if header.links.linkedin %>\;|\;<% endif %>\href{<< header.links.github | tex_url >>}{GitHub}<% endif %>
+    <% if header.links.leetcode and header.leetcode_note %><% if header.links.linkedin or header.links.github %>\;|\;<% endif %>\href{<< header.links.leetcode | tex_url >>}{<< header.leetcode_note | tex >>}<% endif %>
+    }
+\end{center}
+
+\vspace{-4pt}
+
+% ---------- SUMMARY ----------
+\section{Professional Summary}
+
+{<< body_size_cmd >>
+<< summary | tex >>
+}
+
+% ---------- EDUCATION ----------
+\section{Education}
+
+<% for ed in education %>
+\educationEntry
+{<< ed.school | tex >>}
+{<< ed.period | tex >>}
+{<< ed.degree | tex >>}
+{CGPA: << ed.cgpa | tex >>}
+<% endfor %>
+
+% ---------- PROJECTS ----------
+\section{<< projects_heading | tex >>}
+
+<% for proj in projects %>
+\project
+{<< proj.title | tex >>}
+{<< proj.stack | join(', ') | tex >>}
+{<< proj.year | tex >>}
+
+\begin{itemize}
+<% for b in proj.bullets %>
+    \resumeBullet{<< b | tex >>}
+<% endfor %>
+\end{itemize}
+<% endfor %>
+
+% ---------- SKILLS ----------
+\section{<< skills_heading | tex >>}
+
+{<< body_size_cmd >>
+<% for cat, items in skills %>
+\textbf{<< cat | tex >>:} << items | join(', ') | tex >><% if not loop.last or familiar_skills or learning_skills %>\\[<< skill_sep >>pt]<% endif %>
+<% endfor %>
+<% if familiar_skills %>
+\textbf{Familiar with:} << familiar_skills | join(', ') | tex >><% if learning_skills %>\\[<< skill_sep >>pt]<% endif %>
+<% endif %>
+<% if learning_skills %>
+\textbf{Currently learning:} << learning_skills | join(', ') | tex >>
+<% endif %>
+}
+
+% ---------- ACHIEVEMENTS ----------
+\section{<< achievements_heading | tex >>}
+
+\begin{itemize}
+<% for ach in achievements %>
+    \resumeBullet{\textbf{<< ach.title | tex >>:} << ach.detail | tex >>}
+<% endfor %>
+\end{itemize}
+
+% ---------- CERTIFICATIONS ----------
+\section{Certifications}
+
+{<< body_size_cmd >>
+<% for cert in certifications %>
+<% if cert.url %>\href{<< cert.url | tex_url >>}{<< cert.name | tex >>}<% else %><< cert.name | tex >><% endif %><% if not loop.last %>\quad|\quad{}<% endif %>
+<% endfor %>
+}
+
+\end{document}

@@ -1,0 +1,57 @@
+name: CI (Fake Data Tests)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install LaTeX (pdfLaTeX) for 1-page resume tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -e .
+
+      - name: Install Playwright Chromium browser
+        run: python -m playwright install chromium --with-deps
+
+      - name: Verify no personal leak patterns or committed secrets
+        run: |
+          python -c "
+          import pathlib, re, sys
+          bad = [r'gsk_[A-Za-z0-9]{15,}', r'AIza[0-9A-Za-z_-]{25,}', r'sk-or-v1-[A-Za-z0-9]{20,}', r'@gmail\.com', r'C:\\\\Users\\\\']
+          for p in pathlib.Path('.').rglob('*'):
+              if p.is_file() and '.git' not in p.parts:
+                  txt = p.read_text(errors='ignore')
+                  for b in bad:
+                      if re.search(b, txt):
+                          print(f'FAIL: {p} matched {b}')
+                          sys.exit(1)
+          print('Leak check passed.')
+          "
+
+      - name: Run pytest suite on synthetic data (no LLM network calls, no secrets)
+        env:
+          PRIMARY_PROVIDER: groq
+          GROQ_API_KEY: ""
+          GEMINI_API_KEY: ""
+          OPENROUTER_API_KEY: ""
+        run: pytest -v tests

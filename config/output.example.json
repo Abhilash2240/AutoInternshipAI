@@ -1,0 +1,5 @@
+{
+  "filename_format": "{company}_{role}_{date}",
+  "prefix_candidate_name": false,
+  "candidate_prefix": "Your_Name_"
+}

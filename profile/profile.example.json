@@ -1,0 +1,120 @@
+{
+  "firstName": "Your",
+  "lastName": "Name",
+  "fullName": "Your Name",
+  "preferredName": "Your Name",
+  "email": "you@example.invalid",
+  "phone": "+91 0000000000",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "postalCode": "TODO",
+  "street": "TODO",
+  "location": "Bengaluru, Karnataka, India",
+  "linkedin": "https://www.linkedin.com/in/your-handle/",
+  "github": "https://github.com/your-handle/",
+  "leetcode": "https://leetcode.com/u/your-handle/",
+  "portfolio": "",
+  "website": "",
+  "education": [
+    {
+      "institution": "Example University",
+      "degree": "B.Tech in Computer Science and Engineering (AI/ML)",
+      "graduationYear": 2027,
+      "cgpa": "8.9/10",
+      "status": "Currently enrolled (Final-year undergraduate)"
+    }
+  ],
+  "expectedGraduation": "May 2027",
+  "graduationYear": 2027,
+  "classStanding": "Final Year / Pre-final",
+  "enrolled": true,
+  "returningToSchool": "TODO",
+  "workAuthorized": true,
+  "authCountry": "India",
+  "workAuthDetails": "Indian citizen, no sponsorship needed",
+  "needsSponsorship": false,
+  "needsSponsorshipForInternship": false,
+  "availability": {
+    "internship_start": "Available immediately",
+    "internship_duration": "2 to 6 months (flexible)",
+    "full_time_eligibility": "2027 graduate",
+    "notice_period": "TODO"
+  },
+  "availableFrom": "Immediately",
+  "availableUntil": "Flexible (2 to 6 months)",
+  "startDate": "Immediate",
+  "noticePeriod": "TODO",
+  "willingToRelocate": true,
+  "preferredLocations": [
+    "Hyderabad",
+    "Bengaluru",
+    "Pune",
+    "Chennai",
+    "Noida",
+    "Gurugram",
+    "Remote (India-eligible)"
+  ],
+  "targetRoles": [
+    "Software Development Engineer",
+    "Software Engineer Intern",
+    "Backend Developer",
+    "Python Developer",
+    "AI/ML Engineer",
+    "Generative AI Developer",
+    "Agentic AI Developer",
+    "Full Stack Developer",
+    "Data Engineer"
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "JavaScript",
+    "DSA",
+    "OOP",
+    "FastAPI",
+    "REST APIs",
+    "React",
+    "AI/ML",
+    "Generative AI",
+    "LLM API integration",
+    "RAG",
+    "Embeddings",
+    "Vector Databases",
+    "AI Agents",
+    "LangGraph",
+    "Playwright",
+    "Docker",
+    "Git",
+    "PostgreSQL",
+    "SQLite",
+    "Pytest"
+  ],
+  "yearsExperience": 0,
+  "masterResumePath": "profile/master_resume_facts.json",
+  "referenceDocs": [],
+  "browser": {
+    "mode": "separate_playwright_profile",
+    "profileDir": "browser_profile",
+    "manualLogin": true,
+    "neverAutoSubmit": true
+  },
+  "savedAnswers": [
+    {
+      "match": "current company",
+      "answer": ""
+    }
+  ],
+  "writingStyle": {
+    "tone": "concise, factual, technical, direct",
+    "bannedPhrases": [
+      "proven track record",
+      "worked extensively",
+      "deep expertise",
+      "seasoned",
+      "passionate",
+      "synergy",
+      "leverage"
+    ]
+  }
+}

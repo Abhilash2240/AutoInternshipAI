@@ -1,0 +1,162 @@
+{
+  "source_of_truth": "profile/master_resume_facts.json",
+  "secondary_source": "",
+  "header": {
+    "name": "Your Name",
+    "location": "Bengaluru, Karnataka, India",
+    "phone": "+91 0000000000",
+    "email": "you@example.invalid",
+    "links": {
+      "github": "https://github.com/your-handle",
+      "linkedin": "https://www.linkedin.com/in/your-handle/",
+      "leetcode": "https://leetcode.com/u/your-handle/"
+    },
+    "leetcode_note": "LeetCode – 250+ Solved",
+    "source": "profile/master_resume_facts.example.json"
+  },
+  "summary": "Final-year Computer Science undergraduate at Example University (2027, CGPA: 8.9/10) focused on Python backend APIs, applied machine learning, RAG pipelines, and full-stack web development.",
+  "summaries": {
+    "ai_evaluation_content": {
+      "text": "Computer Science undergraduate (2027) focused on LLM evaluation, structured output validation, content quality verification, and reproducible Python tooling.",
+      "source": "profile/master_resume_facts.example.json"
+    }
+  },
+  "education": [
+    {
+      "school": "Example University",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "period": "2023 – 2027",
+      "cgpa": "8.9/10",
+      "source": "profile/master_resume_facts.example.json"
+    }
+  ],
+  "projects": [
+    {
+      "id": "atlas_mlops",
+      "name": "Atlas MLOps – Reproducible Model Control Plane",
+      "year": "2026",
+      "stack": ["Python", "FastAPI", "React", "MLflow", "Prometheus", "Docker"],
+      "url": "https://github.com/your-handle/atlas-mlops",
+      "tags": ["swe", "backend", "aiml", "fullstack", "python"],
+      "source": "profile/master_resume_facts.example.json",
+      "bullets": [
+        "Built a Python and FastAPI platform for dataset registration, SHA-256 fingerprinting, schema validation, reproducible training runs, and MLflow experiment tracking.",
+        "Implemented automated release gates, smoke tests, versioned model serving, and rollback checks using Docker Compose orchestration.",
+        "Added drift monitoring (KS tests and PSI), role-based access control, Prometheus metrics, and React status views."
+      ],
+      "bullets_meta": [
+        {"text": "Built a Python and FastAPI platform for dataset registration, SHA-256 fingerprinting, schema validation, reproducible training runs, and MLflow experiment tracking.", "source": "example"},
+        {"text": "Implemented automated release gates, smoke tests, versioned model serving, and rollback checks using Docker Compose orchestration.", "source": "example"},
+        {"text": "Added drift monitoring (KS tests and PSI), role-based access control, Prometheus metrics, and React status views.", "source": "example"}
+      ]
+    },
+    {
+      "id": "beacon_agents",
+      "name": "Beacon – Bounded Agentic Code & Retrieval Assistant",
+      "year": "2026",
+      "stack": ["Python", "FastAPI", "LangGraph", "SQLAlchemy", "Playwright", "Docker"],
+      "url": "https://github.com/your-handle/beacon-agents",
+      "tags": ["swe", "backend", "python", "genai", "ai_evaluation_content"],
+      "source": "profile/master_resume_facts.example.json",
+      "bullets": [
+        "Developed an AST repository indexer and dependency-aware task planner with DAG workflows, durable checkpoints using SQLAlchemy, and isolated Docker verification.",
+        "Integrated bounded LLM and LangGraph tool workflows with Pydantic structured output validation, sentence-level claim verification, and mandatory human approval gates.",
+        "Built Playwright browser form dry-run helpers supporting multi-page workflows while preserving strict human-in-the-loop stops."
+      ],
+      "bullets_meta": [
+        {"text": "Developed an AST repository indexer and dependency-aware task planner with DAG workflows, durable checkpoints using SQLAlchemy, and isolated Docker verification.", "source": "example"},
+        {"text": "Integrated bounded LLM and LangGraph tool workflows with Pydantic structured output validation, sentence-level claim verification, and mandatory human approval gates.", "source": "example"},
+        {"text": "Built Playwright browser form dry-run helpers supporting multi-page workflows while preserving strict human-in-the-loop stops.", "source": "example"}
+      ]
+    },
+    {
+      "id": "pulse_ui",
+      "name": "PulseFlow – Receipt & Expense Tracker App",
+      "year": "2025",
+      "stack": ["React", "TypeScript", "JavaScript", "FastAPI", "PostgreSQL", "Docker"],
+      "url": "https://github.com/your-handle/pulseflow",
+      "tags": ["fullstack", "swe", "backend"],
+      "source": "profile/master_resume_facts.example.json",
+      "bullets": [
+        "Built a full-stack React and TypeScript web dashboard paired with FastAPI REST APIs and PostgreSQL persistence for categorized expense tracking.",
+        "Implemented client-side search, budget visualizations, CSV export, and JWT session handling backed by automated API and UI tests."
+      ],
+      "bullets_meta": [
+        {"text": "Built a full-stack React and TypeScript web dashboard paired with FastAPI REST APIs and PostgreSQL persistence for categorized expense tracking.", "source": "example"},
+        {"text": "Implemented client-side search, budget visualizations, CSV export, and JWT session handling backed by automated API and UI tests.", "source": "example"}
+      ]
+    },
+    {
+      "id": "quant_etl",
+      "name": "QuantETL – Market Data Pipeline & Strategy Evaluator",
+      "year": "2025",
+      "stack": ["Python", "SQL", "PostgreSQL", "ETL", "Pytest"],
+      "url": "https://github.com/your-handle/quant-etl",
+      "tags": ["python", "backend", "swe", "aiml"],
+      "source": "profile/master_resume_facts.example.json",
+      "bullets": [
+        "Built Python and SQL ETL pipelines ingesting 3+ real-time and historical market datasets into PostgreSQL with schema validation checks to reject corrupt records.",
+        "Designed normalized relational schemas and B-tree indexes, reducing query latency by 45% across backtest queries alongside Pytest test suites with 90%+ coverage."
+      ],
+      "bullets_meta": [
+        {"text": "Built Python and SQL ETL pipelines ingesting 3+ real-time and historical market datasets into PostgreSQL with schema validation checks to reject corrupt records.", "source": "example"},
+        {"text": "Designed normalized relational schemas and B-tree indexes, reducing query latency by 45% across backtest queries alongside Pytest test suites with 90%+ coverage.", "source": "example"}
+      ]
+    },
+    {
+      "id": "semantic_matcher",
+      "name": "Semantic Job Matcher & Vector Retrieval Engine",
+      "year": "2026",
+      "stack": ["Python", "FastAPI", "SQLAlchemy", "SQLite", "Sentence-BERT", "RAG"],
+      "url": "https://github.com/your-handle/semantic-matcher",
+      "tags": ["genai", "aiml", "python", "backend"],
+      "source": "profile/master_resume_facts.example.json",
+      "bullets": [
+        "Built public ATS ingestion pipelines with normalization, deduplication, and SQLAlchemy persistence across Greenhouse, Lever, and Ashby JSON endpoints.",
+        "Integrated Sentence-BERT embeddings, RAG chunking, and prompt engineering rules to score candidate skill overlap with deterministic hard filters."
+      ],
+      "bullets_meta": [
+        {"text": "Built public ATS ingestion pipelines with normalization, deduplication, and SQLAlchemy persistence across Greenhouse, Lever, and Ashby JSON endpoints.", "source": "example"},
+        {"text": "Integrated Sentence-BERT embeddings, RAG chunking, and prompt engineering rules to score candidate skill overlap with deterministic hard filters.", "source": "example"}
+      ]
+    }
+  ],
+  "achievements": [
+    "First Place – Campus AI Hackathon: Built an ML crop recommendation prototype using soil, weather, and rainfall inputs with multilingual output.",
+    "National Coding Challenge Finalist: Ranked in the top 2% of 20,000 student participants in algorithmic problem solving."
+  ],
+  "achievements_meta": [
+    {
+      "title": "First Place – Campus AI Hackathon",
+      "text": "First Place – Campus AI Hackathon: Built an ML crop recommendation prototype using soil, weather, and rainfall inputs with multilingual output.",
+      "source": "example"
+    },
+    {
+      "title": "National Coding Challenge Finalist",
+      "text": "National Coding Challenge Finalist: Ranked in the top 2% of 20,000 student participants in algorithmic problem solving.",
+      "source": "example"
+    }
+  ],
+  "skills": {
+    "Languages": ["Python", "Java", "SQL", "JavaScript", "TypeScript"],
+    "Backend and Databases": ["FastAPI", "REST APIs", "SQLAlchemy", "PostgreSQL", "SQLite"],
+    "AI/ML": ["Machine Learning", "Generative AI", "LLM Integration", "LangGraph", "RAG", "Sentence-BERT", "MLflow", "Prompt Engineering"],
+    "Tools": ["Git", "GitHub", "Docker", "Pytest", "Playwright", "React", "Linux"],
+    "Evaluation and Quality": ["Structured Output Validation", "Hallucination & Claim Auditing", "Rubric Scoring"],
+    "Communication": ["Technical Documentation", "Clear Concise Writing", "Google Workspace", "Microsoft Office"],
+    "Analytical Skills": ["Data Verification", "Root Cause Analysis", "Edge Case Testing"]
+  },
+  "skills_meta": {},
+  "profile_additional_skills": ["AWS", "Azure", "Pydantic", "Vector Databases", "Embeddings", "DSA", "OOP"],
+  "certifications": [
+    "Cloud Practitioner Fundamentals",
+    "Applied AI Engineering Foundations",
+    "Introduction to Computer Networks"
+  ],
+  "certifications_meta": [
+    {"name": "Cloud Practitioner Fundamentals", "url": ""},
+    {"name": "Applied AI Engineering Foundations", "url": ""},
+    {"name": "Introduction to Computer Networks", "url": ""}
+  ],
+  "overleaf_only_facts": []
+}
